@@ -1,0 +1,35 @@
+{
+  "name": "KIC · Korean in Context",
+  "short_name": "KIC",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FAF8FD",
+  "theme_color": "#D81B60",
+  "description": "Learn polite Korean in real situations: lessons, 10,000 words with native audio, tracing and practice. Works offline.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

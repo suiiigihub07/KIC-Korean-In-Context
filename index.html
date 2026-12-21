@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Resolve files next to this page, so the app works at any address
+       (GitHub Pages project path, another host, or a local folder). -->
+  <script>document.write('<base href="' + location.pathname.replace(/[^/]*$/, '') + '">');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="KIC · Korean in Context. Learn polite Korean in real situations, with native-speaker audio. Works offline.">
+  <meta name="theme-color" content="#D81B60">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="KIC">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>KIC · Korean in Context</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #FAF8FD; }
+    #splash { position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 18px;
+      font: 600 15px -apple-system, system-ui, sans-serif; color: #5B5470; }
+    #splash img { width: 96px; height: 96px; border-radius: 24px;
+      box-shadow: 0 12px 30px rgba(216, 27, 96, .25); }
+    #splash b { font-size: 28px; letter-spacing: -.5px;
+      background: linear-gradient(135deg, #FF6B4A, #D81B60, #7B3FE4);
+      -webkit-background-clip: text; background-clip: text; color: transparent; }
+  </style>
+</head>
+<body>
+  <div id="splash"><img src="icons/Icon-192.png" alt=""><b>KIC</b><span>Loading your lessons…</span></div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var s = document.getElementById('splash'); if (s) s.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

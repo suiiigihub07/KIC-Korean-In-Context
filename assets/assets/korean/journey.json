@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "blocks",
+    "stage": 1,
+    "title": "Your first two blocks",
+    "setting": "You wait at a bus stop and watch the bus.",
+    "tip": "Each block is one syllable. Compare the short vowel stroke. It points right in 가 (ga) and left in 서 (seo).",
+    "lines": [
+      {
+        "ko": "가요.",
+        "rr": "gayo.",
+        "en": "It goes."
+      },
+      {
+        "ko": "서요.",
+        "rr": "seoyo.",
+        "en": "It stops."
+      },
+      {
+        "ko": "버스가 가요.",
+        "rr": "beoseuga gayo.",
+        "en": "The bus is going."
+      }
+    ],
+    "challenge": {
+      "ko": "버스가 서요?",
+      "rr": "beoseuga seoyo?",
+      "en": "Is the bus stopping?"
+    },
+    "choices": [
+      "Is the bus going?",
+      "Is the bus stopping?",
+      "Where is the bus?"
+    ],
+    "answer": 1,
+    "why": "The short stroke points left in 서 (seo), so the bus stops. The question mark turns the polite ending -요 into a question."
+  },
+  {
+    "id": "vowels",
+    "stage": 1,
+    "title": "Read a produce label",
+    "setting": "You check a label at a vegetable stall.",
+    "tip": "A circle at the start of a syllable lets the vowel sound come first.",
+    "lines": [
+      {
+        "ko": "오",
+        "rr": "o",
+        "en": "The vowel written as o"
+      },
+      {
+        "ko": "이",
+        "rr": "i",
+        "en": "The vowel written as i"
+      },
+      {
+        "ko": "오이",
+        "rr": "oi",
+        "en": "Cucumber"
+      }
+    ],
+    "challenge": {
+      "ko": "오이예요?",
+      "rr": "oiyeyo?",
+      "en": "Is it a cucumber?"
+    },
+    "choices": [
+      "Is it a carrot?",
+      "Is it an onion?",
+      "Is it a cucumber?"
+    ],
+    "answer": 2,
+    "why": "The first two blocks spell cucumber. The question mark shows that the shopper is checking the label."
+  },
+  {
+    "id": "bottom",
+    "stage": 1,
+    "title": "The bottom of a block",
+    "setting": "Your friend checks the word on a bottle.",
+    "tip": "The final consonant sits under the vowel. Look at the lowest part of each block.",
+    "lines": [
+      {
+        "ko": "무",
+        "rr": "mu",
+        "en": "Radish"
+      },
+      {
+        "ko": "문",
+        "rr": "mun",
+        "en": "Door"
+      },
+      {
+        "ko": "물",
+        "rr": "mul",
+        "en": "Water"
+      }
+    ],
+    "challenge": {
+      "ko": "물이에요?",
+      "rr": "murieyo?",
+      "en": "Is it water?"
+    },
+    "choices": [
+      "Is it water?",
+      "Is it a radish?",
+      "Is it a door?"
+    ],
+    "answer": 0,
+    "why": "The bottom consonant matches the one in water. Its sound links into the next vowel."
+  },
+  {
+    "id": "market",
+    "stage": 1,
+    "title": "Read a menu in blocks",
+    "setting": "Two kinds of tea are listed at a café.",
+    "tip": "Read the final block first to spot the word for tea, then check which fruit comes before it.",
+    "lines": [
+      {
+        "ko": "차",
+        "rr": "cha",
+        "en": "Tea"
+      },
+      {
+        "ko": "유자",
+        "rr": "yuja",
+        "en": "Citron"
+      },
+      {
+        "ko": "모과차",
+        "rr": "mogwacha",
+        "en": "Quince tea"
+      }
+    ],
+    "challenge": {
+      "ko": "유자차예요?",
+      "rr": "yujachayeyo?",
+      "en": "Is it citron tea?"
+    },
+    "choices": [
+      "Is it quince tea?",
+      "Is it citron tea?",
+      "Is it just a citron?"
+    ],
+    "answer": 1,
+    "why": "The two blocks for citron come before the single block for tea. Together they name the drink."
+  },
+  {
+    "id": "signs",
+    "stage": 1,
+    "title": "Find the right exit",
+    "setting": "A classmate checks a sign at the station.",
+    "tip": "Look for the shared last block in the words for entrance and exit. The first block tells them apart.",
+    "lines": [
+      {
+        "ko": "입구",
+        "rr": "ipgu",
+        "en": "Entrance"
+      },
+      {
+        "ko": "출구",
+        "rr": "chulgu",
+        "en": "Exit"
+      },
+      {
+        "ko": "여기가 입구예요?",
+        "rr": "yeogiga ipguyeyo?",
+        "en": "Is this the entrance?"
+      }
+    ],
+    "challenge": {
+      "ko": "여기가 출구예요?",
+      "rr": "yeogiga chulguyeyo?",
+      "en": "Is this the exit?"
+    },
+    "choices": [
+      "Is this the exit?",
+      "Is this the entrance?",
+      "Where is the entrance?"
+    ],
+    "answer": 0,
+    "why": "The sign starts with the block for going out. The question checks whether this is the exit."
+  },
+  {
+    "id": "again",
+    "stage": 1,
+    "title": "Ask for another try",
+    "setting": "You lose track of a word during a language exchange.",
+    "tip": "Find the shared polite request 말씀해 주세요 (please speak). It uses the honorific 말씀 because you are asking a respected listener. The word before it tells you how to help.",
+    "lines": [
+      {
+        "ko": "다시",
+        "rr": "dasi",
+        "en": "Again"
+      },
+      {
+        "ko": "천천히",
+        "rr": "cheoncheonhi",
+        "en": "Slowly"
+      },
+      {
+        "ko": "다시 말씀해 주세요.",
+        "rr": "dasi malsseumhae juseyo.",
+        "en": "Please say it again."
+      }
+    ],
+    "challenge": {
+      "ko": "천천히 말씀해 주세요.",
+      "rr": "cheoncheonhi malsseumhae juseyo.",
+      "en": "Please speak slowly."
+    },
+    "choices": [
+      "Please say it again.",
+      "Please write it down.",
+      "Please speak slowly."
+    ],
+    "answer": 2,
+    "why": "The first word, 천천히, asks for a slower pace. The honorific request 말씀해 주세요 still asks the listener to speak."
+  },
+  {
+    "id": "hello",
+    "stage": 2,
+    "title": "Meet a classmate",
+    "setting": "Two students introduce themselves at orientation.",
+    "tip": "The topic at the start tells you who the description is about. A rising question asks for confirmation.",
+    "lines": [
+      {
+        "ko": "저는 학생이에요.",
+        "rr": "jeoneun haksaengieyo.",
+        "en": "I'm a student."
+      },
+      {
+        "ko": "저는 유학생이에요.",
+        "rr": "jeoneun yuhaksaengieyo.",
+        "en": "I'm an international student."
+      },
+      {
+        "ko": "민수 씨는 학생이에요?",
+        "rr": "Minsu ssineun haksaengieyo?",
+        "en": "Is Minsu a student?"
+      }
+    ],
+    "challenge": {
+      "ko": "민수 씨는 유학생이에요?",
+      "rr": "Minsu ssineun yuhaksaengieyo?",
+      "en": "Is Minsu an international student?"
+    },
+    "choices": [
+      "Am I an international student?",
+      "Is Minsu a teacher?",
+      "Is Minsu an international student?"
+    ],
+    "answer": 2,
+    "why": "Minsu is still the topic. The longer word describes someone studying abroad."
+  },
+  {
+    "id": "cafe",
+    "stage": 2,
+    "title": "Count the drinks",
+    "setting": "You order drinks for friends before class.",
+    "tip": "Read the number just before the cup counter. The drink name comes first.",
+    "lines": [
+      {
+        "ko": "커피 한 잔 주세요.",
+        "rr": "keopi han jan juseyo.",
+        "en": "One coffee, please."
+      },
+      {
+        "ko": "차 두 잔 주세요.",
+        "rr": "cha du jan juseyo.",
+        "en": "Two teas, please."
+      },
+      {
+        "ko": "커피 세 잔 주세요.",
+        "rr": "keopi se jan juseyo.",
+        "en": "Three coffees, please."
+      }
+    ],
+    "challenge": {
+      "ko": "차 세 잔 주세요.",
+      "rr": "cha se jan juseyo.",
+      "en": "Three teas, please."
+    },
+    "choices": [
+      "Three teas, please.",
+      "Two teas, please.",
+      "Three coffees, please."
+    ],
+    "answer": 0,
+    "why": "The first word names tea. The number before the cup counter is the same one used for three coffees."
+  },
+  {
+    "id": "bus",
+    "stage": 2,
+    "title": "Catch the right bus",
+    "setting": "A friend checks the route before you board.",
+    "tip": "The place before the destination marker tells you where the bus goes. A short word before the verb can reverse the meaning.",
+    "lines": [
+      {
+        "ko": "이 버스는 학교에 가요.",
+        "rr": "i beoseuneun hakgyoe gayo.",
+        "en": "This bus goes to school."
+      },
+      {
+        "ko": "이 버스는 역에 가요.",
+        "rr": "i beoseuneun yeoge gayo.",
+        "en": "This bus goes to the station."
+      },
+      {
+        "ko": "이 버스는 학교에 안 가요.",
+        "rr": "i beoseuneun hakgyoe an gayo.",
+        "en": "This bus does not go to school."
+      }
+    ],
+    "challenge": {
+      "ko": "이 버스는 역에 안 가요?",
+      "rr": "i beoseuneun yeoge an gayo?",
+      "en": "Doesn't this bus go to the station?"
+    },
+    "choices": [
+      "Does this bus go to school?",
+      "Doesn't this bus go to the station?",
+      "Doesn't this bus go to school?"
+    ],
+    "answer": 1,
+    "why": "The destination is the station. The negative word before the verb shows the speaker is checking an expectation."
+  },
+  {
+    "id": "meet",
+    "stage": 2,
+    "title": "Set a meeting time",
+    "setting": "Your study partner suggests meeting at a café.",
+    "tip": "Find the hour first. A word after the hour can add half an hour.",
+    "lines": [
+      {
+        "ko": "두 시에 만나요.",
+        "rr": "du sie mannayo.",
+        "en": "Let's meet at two."
+      },
+      {
+        "ko": "세 시에 만나요.",
+        "rr": "se sie mannayo.",
+        "en": "Let's meet at three."
+      },
+      {
+        "ko": "두 시 반에 만나요.",
+        "rr": "du si bane mannayo.",
+        "en": "Let's meet at two thirty."
+      }
+    ],
+    "challenge": {
+      "ko": "세 시 반에 만나요.",
+      "rr": "se si bane mannayo.",
+      "en": "Let's meet at three thirty."
+    },
+    "choices": [
+      "Let's meet at two thirty.",
+      "Let's meet at three.",
+      "Let's meet at three thirty."
+    ],
+    "answer": 2,
+    "why": "The hour has changed to three. The half-hour word is still there, so the meeting starts at three thirty."
+  },
+  {
+    "id": "delivery",
+    "stage": 2,
+    "title": "Leave a parcel",
+    "setting": "A courier asks where to put a package.",
+    "tip": "Read both the landmark and the position word that follows it.",
+    "lines": [
+      {
+        "ko": "문 앞에 두세요.",
+        "rr": "mun ape duseyo.",
+        "en": "Leave it in front of the door."
+      },
+      {
+        "ko": "의자 위에 두세요.",
+        "rr": "uija wie duseyo.",
+        "en": "Leave it on the chair."
+      },
+      {
+        "ko": "의자 옆에 두세요.",
+        "rr": "uija yeope duseyo.",
+        "en": "Leave it beside the chair."
+      }
+    ],
+    "challenge": {
+      "ko": "문 옆에 두세요.",
+      "rr": "mun yeope duseyo.",
+      "en": "Leave it beside the door."
+    },
+    "choices": [
+      "Leave it in front of the door.",
+      "Leave it beside the door.",
+      "Leave it beside the chair."
+    ],
+    "answer": 1,
+    "why": "The landmark has changed from chair to door. The position still means beside."
+  },
+  {
+    "id": "store",
+    "stage": 2,
+    "title": "At the checkout",
+    "setting": "A cashier checks which items you need.",
+    "tip": "A polite negative ending can turn a request for an item into a request to leave it out.",
+    "lines": [
+      {
+        "ko": "봉투 주세요.",
+        "rr": "bongtu juseyo.",
+        "en": "A bag, please."
+      },
+      {
+        "ko": "영수증 주세요.",
+        "rr": "yeongsujeung juseyo.",
+        "en": "A receipt, please."
+      },
+      {
+        "ko": "봉투는 주지 마세요.",
+        "rr": "bongtuneun juji maseyo.",
+        "en": "Please don't give me a bag."
+      }
+    ],
+    "challenge": {
+      "ko": "영수증은 주지 마세요.",
+      "rr": "yeongsujeungeun juji maseyo.",
+      "en": "Please don't give me a receipt."
+    },
+    "choices": [
+      "Please don't give me a receipt.",
+      "Please give me a receipt.",
+      "Please don't give me a bag."
+    ],
+    "answer": 0,
+    "why": "The first word names the receipt. The last two words politely ask the cashier to leave it out."
+  },
+  {
+    "id": "kitchen",
+    "stage": 3,
+    "title": "Chop or wash?",
+    "setting": "A supervisor gives a short request during a restaurant shift.",
+    "tip": "Read the ingredient first, then the action just before the polite ending. The second word softens the request.",
+    "lines": [
+      {
+        "ko": "양파 좀 썰어 주세요.",
+        "rr": "yangpa jom sseoreo juseyo.",
+        "en": "Please chop some onions."
+      },
+      {
+        "ko": "당근 좀 씻어 주세요.",
+        "rr": "danggeun jom ssiseo juseyo.",
+        "en": "Please wash some carrots."
+      },
+      {
+        "ko": "양파 좀 씻어 주세요.",
+        "rr": "yangpa jom ssiseo juseyo.",
+        "en": "Please wash some onions."
+      }
+    ],
+    "challenge": {
+      "ko": "당근 좀 썰어 주세요.",
+      "rr": "danggeun jom sseoreo juseyo.",
+      "en": "Please chop some carrots."
+    },
+    "choices": [
+      "Please wash some carrots.",
+      "Please chop some carrots.",
+      "Please chop some onions."
+    ],
+    "answer": 1,
+    "why": "The ingredient is carrots, as in the second example. The action comes from the first example and means chop."
+  },
+  {
+    "id": "tables",
+    "stage": 3,
+    "title": "Set a table",
+    "setting": "A coworker asks for tableware as a group arrives.",
+    "tip": "The number between the item and its counter tells you how many to bring.",
+    "lines": [
+      {
+        "ko": "접시 두 개 주세요.",
+        "rr": "jeopsi du gae juseyo.",
+        "en": "Two plates, please."
+      },
+      {
+        "ko": "숟가락 세 개 주세요.",
+        "rr": "sutgarak se gae juseyo.",
+        "en": "Three spoons, please."
+      },
+      {
+        "ko": "접시 네 개 주세요.",
+        "rr": "jeopsi ne gae juseyo.",
+        "en": "Four plates, please."
+      }
+    ],
+    "challenge": {
+      "ko": "숟가락 네 개 주세요.",
+      "rr": "sutgarak ne gae juseyo.",
+      "en": "Four spoons, please."
+    },
+    "choices": [
+      "Four spoons, please.",
+      "Three spoons, please.",
+      "Four plates, please."
+    ],
+    "answer": 0,
+    "why": "The longer item name means spoon. The number matches the request for four plates."
+  },
+  {
+    "id": "takeout",
+    "stage": 3,
+    "title": "Here or to go?",
+    "setting": "A customer decides which part of an order to take away.",
+    "tip": "A small ending attached to the item means only. It limits what goes into the bag.",
+    "lines": [
+      {
+        "ko": "빵은 포장해 주세요.",
+        "rr": "ppangeun pojanghae juseyo.",
+        "en": "Please wrap the bread to go."
+      },
+      {
+        "ko": "케이크도 포장해 주세요.",
+        "rr": "keikeudo pojanghae juseyo.",
+        "en": "Please wrap the cake to go as well."
+      },
+      {
+        "ko": "빵만 포장해 주세요.",
+        "rr": "ppangman pojanghae juseyo.",
+        "en": "Please wrap only the bread to go."
+      }
+    ],
+    "challenge": {
+      "ko": "케이크만 포장해 주세요.",
+      "rr": "keikeuman pojanghae juseyo.",
+      "en": "Please wrap only the cake to go."
+    },
+    "choices": [
+      "Please wrap the cake as well.",
+      "Please wrap only the bread to go.",
+      "Please wrap only the cake to go."
+    ],
+    "answer": 2,
+    "why": "The item is cake. Its final syllable limits the request to that item alone."
+  },
+  {
+    "id": "shift",
+    "stage": 3,
+    "title": "Read the shift schedule",
+    "setting": "A new shift appears on the staff noticeboard.",
+    "tip": "The ending on the first time marks the start. The ending on the second marks the finish.",
+    "lines": [
+      {
+        "ko": "두 시부터 일해요.",
+        "rr": "du sibuteo ilhaeyo.",
+        "en": "I work from two."
+      },
+      {
+        "ko": "다섯 시까지 일해요.",
+        "rr": "daseot sikkaji ilhaeyo.",
+        "en": "I work until five."
+      },
+      {
+        "ko": "세 시부터 여섯 시까지 일해요.",
+        "rr": "se sibuteo yeoseot sikkaji ilhaeyo.",
+        "en": "I work from three to six."
+      }
+    ],
+    "challenge": {
+      "ko": "두 시부터 여섯 시까지 일해요.",
+      "rr": "du sibuteo yeoseot sikkaji ilhaeyo.",
+      "en": "I work from two to six."
+    },
+    "choices": [
+      "I work from two to six.",
+      "I work from two to five.",
+      "I work from three to six."
+    ],
+    "answer": 0,
+    "why": "The first hour moved from three to two. The second hour still marks a six o'clock finish."
+  },
+  {
+    "id": "stock",
+    "stage": 3,
+    "title": "Check the fridge",
+    "setting": "A coworker checks what is left before the next shift.",
+    "tip": "A short negative word before the last verb tells you that none of the item remains.",
+    "lines": [
+      {
+        "ko": "우유가 남았어요.",
+        "rr": "uyuga namasseoyo.",
+        "en": "There's milk left."
+      },
+      {
+        "ko": "주스가 남았어요.",
+        "rr": "juseuga namasseoyo.",
+        "en": "There's juice left."
+      },
+      {
+        "ko": "우유가 안 남았어요.",
+        "rr": "uyuga an namasseoyo.",
+        "en": "There's no milk left."
+      }
+    ],
+    "challenge": {
+      "ko": "주스가 안 남았어요?",
+      "rr": "juseuga an namasseoyo?",
+      "en": "Is there no juice left?"
+    },
+    "choices": [
+      "Is there no milk left?",
+      "Is there no juice left?",
+      "Is there still juice left?"
+    ],
+    "answer": 1,
+    "why": "The drink is juice. The short negative word comes before the verb for remaining, so the speaker is checking whether it ran out."
+  },
+  {
+    "id": "counter",
+    "stage": 3,
+    "title": "Confirm a reservation",
+    "setting": "A customer gives a booking time and party size. The host checks the details.",
+    "tip": "The number before the people counter gives the party size. The number before the hour marker gives the time.",
+    "lines": [
+      {
+        "ko": "세 명 예약했어요.",
+        "rr": "se myeong yeyakaesseoyo.",
+        "en": "I booked for three people."
+      },
+      {
+        "ko": "두 명 예약했어요.",
+        "rr": "du myeong yeyakaesseoyo.",
+        "en": "I booked for two people."
+      },
+      {
+        "ko": "여섯 시에 세 명 예약했어요.",
+        "rr": "yeoseot sie se myeong yeyakaesseoyo.",
+        "en": "I booked a table for three at six."
+      }
+    ],
+    "challenge": {
+      "ko": "여섯 시에 두 명 예약했어요?",
+      "rr": "yeoseot sie du myeong yeyakaesseoyo?",
+      "en": "Did you book for two at six?"
+    },
+    "choices": [
+      "Did you book for three at six?",
+      "Did you book for six at two?",
+      "Did you book for two at six?"
+    ],
+    "answer": 2,
+    "why": "Six comes just before the hour marker. Two comes before the people counter, so the table is for two."
+  },
+  {
+    "id": "deadline",
+    "stage": 4,
+    "title": "A new due date",
+    "setting": "Your professor posts a revised deadline for a report.",
+    "tip": "Find the month and day before the deadline marker. Then check which assignment is due.",
+    "lines": [
+      {
+        "ko": "보고서는 오월 이일까지 내세요.",
+        "rr": "bogoseoneun owol iilkkaji naeseyo.",
+        "en": "Submit the report by May 2."
+      },
+      {
+        "ko": "과제는 오월 삼일까지 내세요.",
+        "rr": "gwajeneun owol samilkkaji naeseyo.",
+        "en": "Submit the assignment by May 3."
+      },
+      {
+        "ko": "보고서는 오월 사일까지 내세요.",
+        "rr": "bogoseoneun owol sailkkaji naeseyo.",
+        "en": "Submit the report by May 4."
+      }
+    ],
+    "challenge": {
+      "ko": "보고서는 오월 삼일까지 내세요.",
+      "rr": "bogoseoneun owol samilkkaji naeseyo.",
+      "en": "Submit the report by May 3."
+    },
+    "choices": [
+      "Submit the report by May 4.",
+      "Submit the assignment by May 3.",
+      "Submit the report by May 3."
+    ],
+    "answer": 2,
+    "why": "The first word identifies the report. The month stays May, but the day now matches the deadline for the assignment."
+  },
+  {
+    "id": "repeat",
+    "stage": 4,
+    "title": "Ask a professor for help",
+    "setting": "You miss part of the instructions after a lecture.",
+    "tip": "The respectful question ending softens the request. The words before it specify what would help.",
+    "lines": [
+      {
+        "ko": "다시 설명해 주시겠어요?",
+        "rr": "dasi seolmyeonghae jusigesseoyo?",
+        "en": "Could you explain it again?"
+      },
+      {
+        "ko": "천천히 말해 주시겠어요?",
+        "rr": "cheoncheonhi malhae jusigesseoyo?",
+        "en": "Could you speak slowly?"
+      },
+      {
+        "ko": "다시 말해 주시겠어요?",
+        "rr": "dasi malhae jusigesseoyo?",
+        "en": "Could you say it again?"
+      }
+    ],
+    "challenge": {
+      "ko": "천천히 설명해 주시겠어요?",
+      "rr": "cheoncheonhi seolmyeonghae jusigesseoyo?",
+      "en": "Could you explain it slowly?"
+    },
+    "choices": [
+      "Could you explain it slowly?",
+      "Could you explain it again?",
+      "Could you write it down slowly?"
+    ],
+    "answer": 0,
+    "why": "The first word asks for a slower pace. The next asks for an explanation, which is more specific than simply speaking."
+  },
+  {
+    "id": "library",
+    "stage": 4,
+    "title": "Borrow or return?",
+    "setting": "A library assistant explains what to do with two books.",
+    "tip": "Look for the action at the end. The first word points to a book near the speaker or farther away.",
+    "lines": [
+      {
+        "ko": "이 책을 빌리세요.",
+        "rr": "i chaegeul billiseyo.",
+        "en": "Borrow this book."
+      },
+      {
+        "ko": "저 책을 빌리세요.",
+        "rr": "jeo chaegeul billiseyo.",
+        "en": "Borrow that book over there."
+      },
+      {
+        "ko": "이 책을 반납하세요.",
+        "rr": "i chaegeul bannapaseyo.",
+        "en": "Return this book."
+      }
+    ],
+    "challenge": {
+      "ko": "저 책을 반납하세요.",
+      "rr": "jeo chaegeul bannapaseyo.",
+      "en": "Return that book over there."
+    },
+    "choices": [
+      "Borrow that book over there.",
+      "Return that book over there.",
+      "Return this book."
+    ],
+    "answer": 1,
+    "why": "The first word points to the farther book. The final verb asks for a return."
+  },
+  {
+    "id": "office",
+    "stage": 4,
+    "title": "At the campus office",
+    "setting": "A staff member checks which document you brought.",
+    "tip": "The ending asks you to show something. A syllable attached to the document name can mean also or only.",
+    "lines": [
+      {
+        "ko": "여권을 보여 주세요.",
+        "rr": "yeogwoneul boyeo juseyo.",
+        "en": "Please show your passport."
+      },
+      {
+        "ko": "학생증도 보여 주세요.",
+        "rr": "haksaengjeungdo boyeo juseyo.",
+        "en": "Please show your student ID too."
+      },
+      {
+        "ko": "여권만 보여 주세요.",
+        "rr": "yeogwonman boyeo juseyo.",
+        "en": "Please show only your passport."
+      }
+    ],
+    "challenge": {
+      "ko": "학생증만 보여 주세요.",
+      "rr": "haksaengjeungman boyeo juseyo.",
+      "en": "Please show only your student ID."
+    },
+    "choices": [
+      "Please show your student ID too.",
+      "Please show only your passport.",
+      "Please show only your student ID."
+    ],
+    "answer": 2,
+    "why": "The student ID is now the only item requested. The final syllable on the document name changes the scope."
+  },
+  {
+    "id": "group",
+    "stage": 4,
+    "title": "Share the project work",
+    "setting": "Your team decides who will prepare each part of a presentation.",
+    "tip": "When the speaker volunteers, the ending shows their intention. Check the object to identify the task.",
+    "lines": [
+      {
+        "ko": "제가 자료를 준비할게요.",
+        "rr": "jega jaryoreul junbihalgeyo.",
+        "en": "I'll prepare the materials."
+      },
+      {
+        "ko": "제가 발표를 할게요.",
+        "rr": "jega balpyoreul halgeyo.",
+        "en": "I'll give the presentation."
+      },
+      {
+        "ko": "제가 사진을 고를게요.",
+        "rr": "jega sajineul goreulgeyo.",
+        "en": "I'll choose the photos."
+      }
+    ],
+    "challenge": {
+      "ko": "제가 사진을 준비할게요.",
+      "rr": "jega sajineul junbihalgeyo.",
+      "en": "I'll prepare the photos."
+    },
+    "choices": [
+      "I'll choose the photos.",
+      "I'll prepare the photos.",
+      "I'll prepare the materials."
+    ],
+    "answer": 1,
+    "why": "The speaker still refers to the photos. The final verb changes from choosing to preparing."
+  },
+  {
+    "id": "venue",
+    "stage": 4,
+    "title": "Find your study group",
+    "setting": "A classmate suggests a meeting spot after class.",
+    "tip": "The location word follows the building name. Read both before deciding where to go.",
+    "lines": [
+      {
+        "ko": "도서관 앞에서 만나요.",
+        "rr": "doseogwan apeseo mannayo.",
+        "en": "Let's meet in front of the library."
+      },
+      {
+        "ko": "카페 안에서 만나요.",
+        "rr": "kape aneseo mannayo.",
+        "en": "Let's meet inside the café."
+      },
+      {
+        "ko": "도서관 안에서 만나요.",
+        "rr": "doseogwan aneseo mannayo.",
+        "en": "Let's meet inside the library."
+      }
+    ],
+    "challenge": {
+      "ko": "카페 앞에서 만나요.",
+      "rr": "kape apeseo mannayo.",
+      "en": "Let's meet in front of the café."
+    },
+    "choices": [
+      "Let's meet in front of the café.",
+      "Let's meet inside the café.",
+      "Let's meet in front of the library."
+    ],
+    "answer": 0,
+    "why": "The building is the café. The next word matches the location in front of the library."
+  },
+  {
+    "id": "permission",
+    "stage": 5,
+    "title": "Ask before recording",
+    "setting": "Before a seminar, you check the rules for taking photos and making recordings.",
+    "tip": "A question can ask permission. In a rule, look for a negative word just before the final verb.",
+    "lines": [
+      {
+        "ko": "여기서 사진을 찍어도 돼요?",
+        "rr": "yeogiseo sajineul jjigeodo dwaeyo?",
+        "en": "May I take photos here?"
+      },
+      {
+        "ko": "여기서 녹음해도 돼요?",
+        "rr": "yeogiseo nogeumhaedo dwaeyo?",
+        "en": "May I record audio here?"
+      },
+      {
+        "ko": "여기서 사진을 찍으면 안 돼요.",
+        "rr": "yeogiseo sajineul jjigeumyeon an dwaeyo.",
+        "en": "You must not take photos here."
+      }
+    ],
+    "challenge": {
+      "ko": "여기서 녹음하면 안 돼요.",
+      "rr": "yeogiseo nogeumhamyeon an dwaeyo.",
+      "en": "You must not record audio here."
+    },
+    "choices": [
+      "You may record audio here.",
+      "You must not record audio here.",
+      "You must not take photos here."
+    ],
+    "answer": 1,
+    "why": "The activity is audio recording. The negative construction after it expresses a rule against doing it."
+  },
+  {
+    "id": "rain",
+    "stage": 5,
+    "title": "A change of plans",
+    "setting": "The student club needs a backup plan for rain.",
+    "tip": "A condition makes the plan depend on the weather. A concession means the plan holds even if the weather changes.",
+    "lines": [
+      {
+        "ko": "비가 오면 실내에서 만나요.",
+        "rr": "biga omyeon sillaeeseo mannayo.",
+        "en": "If it rains, let's meet indoors."
+      },
+      {
+        "ko": "비가 와도 공원에서 만나요.",
+        "rr": "biga wado gongwoneseo mannayo.",
+        "en": "Even if it rains, let's meet in the park."
+      },
+      {
+        "ko": "비가 오면 카페에서 만나요.",
+        "rr": "biga omyeon kapeeseo mannayo.",
+        "en": "If it rains, let's meet at the café."
+      }
+    ],
+    "challenge": {
+      "ko": "비가 와도 카페에서 만나요.",
+      "rr": "biga wado kapeeseo mannayo.",
+      "en": "Even if it rains, let's meet at the café."
+    },
+    "choices": [
+      "If it rains, let's meet at the café.",
+      "Even if it rains, let's meet in the park.",
+      "Even if it rains, let's meet at the café."
+    ],
+    "answer": 2,
+    "why": "The first two words together mean even if it rains. The plan to meet at the café holds despite the weather."
+  },
+  {
+    "id": "relay",
+    "stage": 5,
+    "title": "Pass on a message",
+    "setting": "You relay a professor's instructions to an absent teammate.",
+    "tip": "A reported instruction tells someone what to do. A reported suggestion proposes doing something together.",
+    "lines": [
+      {
+        "ko": "교수님이 내일 오라고 하셨어요.",
+        "rr": "gyosunimi naeil orago hasyeosseoyo.",
+        "en": "The professor said to come tomorrow."
+      },
+      {
+        "ko": "교수님이 같이 가자고 하셨어요.",
+        "rr": "gyosunimi gachi gajago hasyeosseoyo.",
+        "en": "The professor suggested going together."
+      },
+      {
+        "ko": "교수님이 오늘 만나자고 하셨어요.",
+        "rr": "gyosunimi oneul mannajago hasyeosseoyo.",
+        "en": "The professor suggested meeting today."
+      }
+    ],
+    "challenge": {
+      "ko": "교수님이 내일 만나자고 하셨어요.",
+      "rr": "gyosunimi naeil mannajago hasyeosseoyo.",
+      "en": "The professor suggested meeting tomorrow."
+    },
+    "choices": [
+      "The professor suggested meeting tomorrow.",
+      "The professor suggested meeting today.",
+      "The professor told us to come tomorrow."
+    ],
+    "answer": 0,
+    "why": "The reported suggestion is to meet. The time word changes the plan from today to tomorrow."
+  },
+  {
+    "id": "timing",
+    "stage": 5,
+    "title": "Before or after class?",
+    "setting": "You arrange when to send a file to your project partner.",
+    "tip": "The time phrase follows the event. Its last word tells you which side of that event the request belongs on.",
+    "lines": [
+      {
+        "ko": "수업 전에 파일을 보내 주세요.",
+        "rr": "sueop jeone paireul bonae juseyo.",
+        "en": "Please send the file before class."
+      },
+      {
+        "ko": "수업 후에 전화해 주세요.",
+        "rr": "sueop hue jeonhwahae juseyo.",
+        "en": "Please call after class."
+      },
+      {
+        "ko": "회의 후에 파일을 보내 주세요.",
+        "rr": "hoeui hue paireul bonae juseyo.",
+        "en": "Please send the file after the meeting."
+      }
+    ],
+    "challenge": {
+      "ko": "수업 후에 파일을 보내 주세요.",
+      "rr": "sueop hue paireul bonae juseyo.",
+      "en": "Please send the file after class."
+    },
+    "choices": [
+      "Please send the file before class.",
+      "Please call after class.",
+      "Please send the file after class."
+    ],
+    "answer": 2,
+    "why": "The event is class, and the next word places the action after it. The requested action is sending the file."
+  },
+  {
+    "id": "doubt",
+    "stage": 5,
+    "title": "How certain is the plan?",
+    "setting": "A teammate shares an update about a possible schedule change.",
+    "tip": "The last two words can express a possibility. Check whether the speaker confirms a change or only says it might happen.",
+    "lines": [
+      {
+        "ko": "발표가 연기됐어요.",
+        "rr": "balpyoga yeongidwaesseoyo.",
+        "en": "The presentation was postponed."
+      },
+      {
+        "ko": "회의가 취소됐어요.",
+        "rr": "hoeuiga chwisodwaesseoyo.",
+        "en": "The meeting was canceled."
+      },
+      {
+        "ko": "발표가 취소될지도 몰라요.",
+        "rr": "balpyoga chwisodoeljido mollayo.",
+        "en": "The presentation might be canceled."
+      }
+    ],
+    "challenge": {
+      "ko": "회의가 연기될지도 몰라요.",
+      "rr": "hoeuiga yeongidoeljido mollayo.",
+      "en": "The meeting might be postponed."
+    },
+    "choices": [
+      "The meeting might be postponed.",
+      "The meeting has been postponed.",
+      "The presentation might be canceled."
+    ],
+    "answer": 0,
+    "why": "The event is the meeting, and the change is a delay. The final expression leaves the outcome open."
+  },
+  {
+    "id": "alternative",
+    "stage": 5,
+    "title": "Negotiate a new deadline",
+    "setting": "You write a polite email asking to move a submission date.",
+    "tip": "The first date names the original plan. The date after the word for instead is the proposed replacement.",
+    "lines": [
+      {
+        "ko": "오늘 대신 내일 제출해도 될까요?",
+        "rr": "oneul daesin naeil jechulhaedo doelkkayo?",
+        "en": "Could I submit it tomorrow instead of today?"
+      },
+      {
+        "ko": "오전에 제출해도 될까요?",
+        "rr": "ojeone jechulhaedo doelkkayo?",
+        "en": "Could I submit it in the morning?"
+      },
+      {
+        "ko": "내일 오후에 제출해도 될까요?",
+        "rr": "naeil ohue jechulhaedo doelkkayo?",
+        "en": "Could I submit it tomorrow afternoon?"
+      }
+    ],
+    "challenge": {
+      "ko": "오늘 대신 내일 오전에 제출해도 될까요?",
+      "rr": "oneul daesin naeil ojeone jechulhaedo doelkkayo?",
+      "en": "Could I submit it tomorrow morning instead of today?"
+    },
+    "choices": [
+      "Could I submit it today instead of tomorrow morning?",
+      "Could I submit it tomorrow morning instead of today?",
+      "Could I submit it tomorrow afternoon instead of today?"
+    ],
+    "answer": 1,
+    "why": "Today is the original date. The speaker asks permission to switch to tomorrow morning. The change still needs approval."
+  },
+  {
+    "id": "copies",
+    "stage": 6,
+    "title": "Optional or forbidden?",
+    "setting": "You compare instructions from offices that accept different documents.",
+    "tip": "Find the negative word. Before the action it can remove a duty. After the condition it can forbid the action.",
+    "lines": [
+      {
+        "ko": "사본도 내야 해요.",
+        "rr": "sabondo naeya haeyo.",
+        "en": "You have to submit a copy too."
+      },
+      {
+        "ko": "원본은 안 내도 돼요.",
+        "rr": "wonboneun an naedo dwaeyo.",
+        "en": "You don't have to submit the original."
+      },
+      {
+        "ko": "사본은 내면 안 돼요.",
+        "rr": "saboneun naemyeon an dwaeyo.",
+        "en": "You must not submit a copy."
+      }
+    ],
+    "challenge": {
+      "ko": "원본은 내면 안 돼요.",
+      "rr": "wonboneun naemyeon an dwaeyo.",
+      "en": "You must not submit the original."
+    },
+    "choices": [
+      "You don't have to submit the original.",
+      "You must not submit the original.",
+      "You have to submit the original too."
+    ],
+    "answer": 1,
+    "why": "The original is still the topic. Moving the negative after the condition changes an optional step into a prohibition."
+  },
+  {
+    "id": "handover",
+    "stage": 6,
+    "title": "Who stays to clean?",
+    "setting": "Two coworkers decide who can leave early and who will finish the shift.",
+    "tip": "The speaker commits to the first action. The polite ending asks the listener to do the second one.",
+    "lines": [
+      {
+        "ko": "제가 마감할 테니 먼저 가세요.",
+        "rr": "jega magamhal teni meonjeo gaseyo.",
+        "en": "I'll close up, so you can leave first."
+      },
+      {
+        "ko": "제가 먼저 갈 테니 마감해 주세요.",
+        "rr": "jega meonjeo gal teni magamhae juseyo.",
+        "en": "I'll leave first, so please close up."
+      },
+      {
+        "ko": "제가 청소할 테니 먼저 가세요.",
+        "rr": "jega cheongsohal teni meonjeo gaseyo.",
+        "en": "I'll clean up, so you can leave first."
+      }
+    ],
+    "challenge": {
+      "ko": "제가 먼저 갈 테니 청소해 주세요.",
+      "rr": "jega meonjeo gal teni cheongsohae juseyo.",
+      "en": "I'll leave first, so please clean up."
+    },
+    "choices": [
+      "I'll clean up, so you can leave first.",
+      "I'll leave first, so please close up.",
+      "I'll leave first, so please clean up."
+    ],
+    "answer": 2,
+    "why": "The speaker plans to leave first. Cleaning comes in the request at the end, so the listener gets that task."
+  },
+  {
+    "id": "source",
+    "stage": 6,
+    "title": "Heard or assumed?",
+    "setting": "The meeting room is empty. You compare what two teammates understood.",
+    "tip": "Read to the end. A speaker can report what someone said or describe what they had assumed.",
+    "lines": [
+      {
+        "ko": "회의가 취소된 줄 알았어요.",
+        "rr": "hoeuiga chwisodoen jul arasseoyo.",
+        "en": "I thought the meeting had been canceled."
+      },
+      {
+        "ko": "회의가 취소됐다고 들었어요.",
+        "rr": "hoeuiga chwisodwaetdago deureosseoyo.",
+        "en": "I heard the meeting had been canceled."
+      },
+      {
+        "ko": "회의가 연기된 줄 알았어요.",
+        "rr": "hoeuiga yeongidoen jul arasseoyo.",
+        "en": "I thought the meeting had been postponed."
+      }
+    ],
+    "challenge": {
+      "ko": "회의가 연기됐다고 들었어요.",
+      "rr": "hoeuiga yeongidwaetdago deureosseoyo.",
+      "en": "I heard the meeting had been postponed."
+    },
+    "choices": [
+      "I heard the meeting had been postponed.",
+      "I thought the meeting had been postponed.",
+      "I heard the meeting had been canceled."
+    ],
+    "answer": 0,
+    "why": "The change is a delay. The final verb tells you the speaker heard about it from someone else."
+  },
+  {
+    "id": "notify",
+    "stage": 6,
+    "title": "When should I call?",
+    "setting": "Your project team is waiting for the results of a campus competition.",
+    "tip": "An event can set a deadline or trigger an immediate response. Check the timing and the requested action separately.",
+    "lines": [
+      {
+        "ko": "결과가 나오는 대로 알려 주세요.",
+        "rr": "gyeolgwaga naoneun daero allyeo juseyo.",
+        "en": "Let me know as soon as the results come out."
+      },
+      {
+        "ko": "결과가 나오기 전에 전화해 주세요.",
+        "rr": "gyeolgwaga naogi jeone jeonhwahae juseyo.",
+        "en": "Please call before the results come out."
+      },
+      {
+        "ko": "결과가 나오면 문자로 알려 주세요.",
+        "rr": "gyeolgwaga naomyeon munjaro allyeo juseyo.",
+        "en": "Please text me when the results come out."
+      }
+    ],
+    "challenge": {
+      "ko": "결과가 나오는 대로 전화해 주세요.",
+      "rr": "gyeolgwaga naoneun daero jeonhwahae juseyo.",
+      "en": "Please call as soon as the results come out."
+    },
+    "choices": [
+      "Please call before the results come out.",
+      "Please call as soon as the results come out.",
+      "Please text me as soon as the results come out."
+    ],
+    "answer": 1,
+    "why": "The timing matches the first request. The team wants a phone call immediately when the results appear."
+  },
+  {
+    "id": "recovery",
+    "stage": 6,
+    "title": "What went missing?",
+    "setting": "After a shared folder changes, you check what your teammate can still see.",
+    "tip": "Check what the speaker denies. Ruling out a total loss leaves open how many individual files went missing.",
+    "lines": [
+      {
+        "ko": "파일이 모두 사라졌어요.",
+        "rr": "pairi modu sarajyeosseoyo.",
+        "en": "All the files disappeared."
+      },
+      {
+        "ko": "파일이 하나도 안 사라졌어요.",
+        "rr": "pairi hanado an sarajyeosseoyo.",
+        "en": "None of the files disappeared."
+      },
+      {
+        "ko": "사진이 모두 사라진 건 아니에요.",
+        "rr": "sajini modu sarajin geon anieyo.",
+        "en": "Not all the photos disappeared."
+      }
+    ],
+    "challenge": {
+      "ko": "파일이 모두 사라진 건 아니에요.",
+      "rr": "pairi modu sarajin geon anieyo.",
+      "en": "Not all the files disappeared."
+    },
+    "choices": [
+      "Not all the files disappeared.",
+      "None of the files disappeared.",
+      "All the files disappeared."
+    ],
+    "answer": 0,
+    "why": "The ending rules out losing every file. At least one remains, but the speaker gives no exact count."
+  },
+  {
+    "id": "lastbus",
+    "stage": 6,
+    "title": "A missed connection",
+    "setting": "After the bus pulls away, you think about how you could have caught it.",
+    "tip": "Compare a plan that is still possible with a past choice the speaker can only imagine changing.",
+    "lines": [
+      {
+        "ko": "택시를 타면 제시간에 도착할 거예요.",
+        "rr": "taeksireul tamyeon jesigane dochakal geoyeyo.",
+        "en": "If I take a taxi, I'll arrive on time."
+      },
+      {
+        "ko": "택시를 탔더라면 제시간에 도착했을 텐데요.",
+        "rr": "taeksireul tatdeoramyeon jesigane dochakaesseul tendeyo.",
+        "en": "If I'd taken a taxi, I would have arrived on time."
+      },
+      {
+        "ko": "일찍 나가면 버스를 탈 수 있어요.",
+        "rr": "iljjik nagamyeon beoseureul tal su isseoyo.",
+        "en": "If I leave early, I can catch the bus."
+      }
+    ],
+    "challenge": {
+      "ko": "일찍 나갔더라면 버스를 탈 수 있었을 텐데요.",
+      "rr": "iljjik nagatdeoramyeon beoseureul tal su isseosseul tendeyo.",
+      "en": "If I'd left early, I could have caught the bus."
+    },
+    "choices": [
+      "If I leave early, I can catch the bus.",
+      "I left early and caught the bus.",
+      "If I'd left early, I could have caught the bus."
+    ],
+    "answer": 2,
+    "why": "The speaker imagines changing a past departure. Catching the bus was a missed possibility."
+  }
+]
