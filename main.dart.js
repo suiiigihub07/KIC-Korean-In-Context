@@ -202287,7 +202287,7 @@
     call$1(ctx) {
       var _null = null,
         t1 = B.EdgeInsets_20_12_20_32.copyWith$1$top(0);
-      return A.SafeArea$(true, A.SingleChildScrollView$(A.Column$(A._setArrayType([B.Text_1eI, B.Text_lSa, B.Divider_28_null_null, B.Text_TOl, B.SizedBox_null_12_null_null, B.Text_2zx, B.SizedBox_null_12_null_null, B.Text_mEk, B.SizedBox_null_12_null_null, B.Text_XWz, B.SizedBox_null_12_null_null, B.Text_E6Y, B.Divider_28_null_null, B.Text_8Oq, B.SizedBox_null_8_null_null, B.Text_kMJ, A.TextButton$(B.Text_NWG, _null, _null, _null, new A._ProgressTab_about__closure(ctx), _null, _null), A.FilledButton$(B.Text_BnU, _null, new A._ProgressTab_about__closure0(ctx), _null)], type$.JSArray_Widget), B.CrossAxisAlignment_0, B.MainAxisAlignment_0, B.MainAxisSize_1), _null, t1, B.Axis_1), false, B.EdgeInsets_0_0_0_0, true);
+      return A.SafeArea$(true, A.SingleChildScrollView$(A.Column$(A._setArrayType([B.Text_1eI, B.Text_lSa, B.Divider_28_null_null, B.Text_TOl, B.SizedBox_null_12_null_null, B.Text_2zx, B.SizedBox_null_12_null_null, B.Text_mEk, B.SizedBox_null_12_null_null, B.Text_XWz, B.SizedBox_null_12_null_null, B.Text_HCP, B.Divider_28_null_null, B.Text_8Oq, B.SizedBox_null_8_null_null, B.Text_kMJ, A.TextButton$(B.Text_NWG, _null, _null, _null, new A._ProgressTab_about__closure(ctx), _null, _null), A.FilledButton$(B.Text_BnU, _null, new A._ProgressTab_about__closure0(ctx), _null)], type$.JSArray_Widget), B.CrossAxisAlignment_0, B.MainAxisAlignment_0, B.MainAxisSize_1), _null, t1, B.Axis_1), false, B.EdgeInsets_0_0_0_0, true);
     },
     $signature: 125
   };
@@ -221459,10 +221459,10 @@
     B.Text_BnU = new A.Text("Close", null, null, null, null, null, null, null, null, null, null);
     B.Text_C9x = new A.Text("The answer is", null, B.TextStyle_sDB, null, null, null, null, null, null, null, null);
     B.Text_CIY = new A.Text("You can stay and retry the save without repeating the lesson.", null, null, null, null, null, null, null, null, null, null);
-    B.Text_E6Y = new A.Text("Most vocabulary (meanings, definitions, example sentences, standard pronunciations and the native-speaker recordings) comes from the Basic Korean Dictionary (\ud55c\uad6d\uc5b4\uae30\ucd08\uc0ac\uc804) of the National Institute of Korean Language, krdict.korean.go.kr, used under the Creative Commons Attribution-ShareAlike 2.0 Korea license. The selection, grouping and English shortening were adapted for KIC, and the recordings were trimmed and compressed. Those example sentences have no English translation.", null, B.TextStyle_sDB, null, null, null, null, null, null, null, null);
     B.Text_EQY = new A.Text("Mixed vocabulary", null, B.TextStyle_cPb, null, null, null, null, null, null, null, null);
     B.Text_FI9 = new A.Text("Practice these", null, null, null, null, null, null, null, null, null, null);
     B.Text_H01 = new A.Text("Korean voice", null, null, null, null, null, null, null, null, null, null);
+    B.Text_HCP = new A.Text("Most vocabulary (meanings, definitions, example sentences, standard pronunciations and the native-speaker recordings) comes from the Basic Korean Dictionary (\ud55c\uad6d\uc5b4\uae30\ucd08\uc0ac\uc804) of the National Institute of Korean Language, krdict.korean.go.kr, used under the Creative Commons Attribution-ShareAlike 2.0 Korea license. The selection, grouping and English shortening were adapted for KIC, and the recordings were trimmed and compressed. Those example sentences have no English translation. The font, KIC Sans, is a subset of Pretendard by Kil Hyung-jin, used under the SIL Open Font License 1.1.", null, B.TextStyle_sDB, null, null, null, null, null, null, null, null);
     B.Text_Hcz = new A.Text("EXAMPLE", null, B.TextStyle_DNg, null, null, null, null, null, null, null, null);
     B.Text_K0g = new A.Text("Save checkpoint", null, null, null, null, null, null, null, null, null, null);
     B.Text_K6m = new A.Text("I said it clearly", null, null, null, null, null, null, null, null, null, null);
